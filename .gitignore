@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+venv/
+.env.example
+backend/.env
+backend/.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Data / Models
+data/vectorstore/
+data/documents/
+*.sqlite3
+
+# OS
+.DS_Store
+Thumbs.db
